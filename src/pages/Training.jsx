@@ -799,7 +799,7 @@ export function Payments() {
   const { data, user } = useApp(),
     [receipt, setReceipt] = useState(null);
   const text = (r) =>
-    `SPORTIVO — SIMULATED PAYMENT RECEIPT\n\nReceipt: ${r.id}\nAthlete: ${data.users.find((u) => u.id === r.studentId)?.name || user.name}\nDate: ${r.date}\nProgramme: ${r.sport}\nPlan: ${r.plan}\nAmount: INR ${r.amount}\nStatus: ${r.status}\n\nDemo transaction. No money was collected.`;
+    `SPORTRIO — SIMULATED PAYMENT RECEIPT\n\nReceipt: ${r.id}\nAthlete: ${data.users.find((u) => u.id === r.studentId)?.name || user.name}\nDate: ${r.date}\nProgramme: ${r.sport}\nPlan: ${r.plan}\nAmount: INR ${r.amount}\nStatus: ${r.status}\n\nDemo transaction. No money was collected.`;
   return (
     <>
       <Intro
@@ -843,7 +843,7 @@ export function Payments() {
               className="button"
               onClick={() =>
                 download(
-                  "sportivo-receipt-" + receipt.id + ".txt",
+                  "sportrio-receipt-" + receipt.id + ".txt",
                   text(receipt),
                 )
               }

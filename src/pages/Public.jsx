@@ -25,7 +25,7 @@ export function SportArt({ sport }) {
       {["cricket", "football", "basketball"].includes(sport) ? (
         <img
           src={"/images/sport-" + sport + ".jpg"}
-          alt={sport + " training at Sportivo"}
+          alt={sport + " training at Sportrio"}
         />
       ) : (
         <div className="ball" aria-hidden="true">
@@ -165,7 +165,7 @@ export function Home() {
               <i />
             </div>
           </div>
-          <span className="corner-label">SPORTIVO / ACADEMY</span>
+          <span className="corner-label">SPORTRIO / ACADEMY</span>
         </div>
       </section>
       <section className="value-strip">
@@ -216,7 +216,7 @@ export function Home() {
               Leave the crowded batches and scattered updates behind. Your
               coach, schedule and progress belong in one place.
             </p>
-            <ButtonLink to="/about">The Sportivo approach</ButtonLink>
+            <ButtonLink to="/about">The Sportrio approach</ButtonLink>
           </div>
           <div className="steps">
             {[
@@ -493,7 +493,7 @@ export function About() {
   return (
     <main className="container page">
       <Intro
-        eyebrow="THIS IS SPORTIVO"
+        eyebrow="THIS IS SPORTRIO"
         title="More than a place to train."
         description="A connected academy for cricket, football and basketball in Bengaluru. Built around focused coaching, consistent practice and visible progress."
       />
@@ -572,7 +572,7 @@ export function Contact() {
             description="Ask about programmes, coaching, memberships or joining a cohort."
           />
           <div className="panel">
-            <h3>Sportivo Athletic Academy</h3>
+            <h3>Sportrio Athletic Academy</h3>
             <p>Bengaluru, India</p>
             <p>Cricket · Football · Basketball</p>
             <p className="muted">

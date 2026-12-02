@@ -108,7 +108,7 @@ export default function Auth({ role = "student", register = false }) {
             ))}
           </div>
         </div>
-        <small>SPORTIVO ATHLETIC ACADEMY / BENGALURU</small>
+        <small>SPORTRIO ATHLETIC ACADEMY / BENGALURU</small>
       </aside>
       <section className="auth-form-area">
         <Link to="/" className="text-link">
@@ -322,7 +322,7 @@ export default function Auth({ role = "student", register = false }) {
 
           {!forgot && role === "student" && (
             <p className="auth-switch">
-              {register ? "Already part of the academy?" : "New to Sportivo?"}{" "}
+              {register ? "Already part of the academy?" : "New to Sportrio?"}{" "}
               <Link
                 to={
                   register
@@ -336,7 +336,7 @@ export default function Auth({ role = "student", register = false }) {
           )}
 
           <p className="micro-copy">
-            Sportivo Athletic Academy · Secure Workspace
+            Sportrio Athletic Academy · Secure Workspace
           </p>
         </div>
       </section>

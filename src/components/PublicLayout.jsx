@@ -76,7 +76,7 @@ export default function PublicLayout() {
           </div>
         </div>
         <div className="container footer-bottom">
-          <span>© {new Date().getFullYear()} Sportivo Athletic Academy</span>
+          <span>© {new Date().getFullYear()} Sportrio Athletic Academy</span>
           <span>TRAIN WITH PURPOSE. PLAY WITH BELIEF.</span>
         </div>
       </footer>

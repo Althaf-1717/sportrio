@@ -16,11 +16,11 @@ export const initials = (s) =>
     .join("");
 export function Brand() {
   return (
-    <Link to="/" className="brand" aria-label="Sportivo home">
+    <Link to="/" className="brand" aria-label="Sportrio home">
       <span className="brand-mark">
         <Activity size={25} />
       </span>
-      sportivo<span className="brand-dot">®</span>
+      sportrio<span className="brand-dot">®</span>
     </Link>
   );
 }
@@ -35,7 +35,7 @@ export function ButtonLink({ to, children, secondary = false }) {
 export function Intro({ eyebrow, title: heading, description }) {
   return (
     <header className="intro">
-      <div className="eyebrow">{eyebrow || "THE SPORTIVO ACADEMY"}</div>
+      <div className="eyebrow">{eyebrow || "THE SPORTRIO ACADEMY"}</div>
       <h1>{heading}</h1>
       {description && <p>{description}</p>}
     </header>
@@ -147,7 +147,7 @@ export function exportCSV(rows) {
       .replaceAll('"', '""') +
     '"';
   download(
-    "sportivo-records.csv",
+    "sportrio-records.csv",
     [
       keys.map(cell).join(","),
       ...rows.map((r) => keys.map((k) => cell(r[k])).join(",")),

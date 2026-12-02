@@ -50,7 +50,7 @@ export function AppProvider({ children }) {
   if (error)
     return (
       <main className="container page">
-        <h1>Unable to open Sportivo</h1>
+        <h1>Unable to open Sportrio</h1>
         <p role="alert">{error}</p>
         <button onClick={() => location.reload()}>Try again</button>
       </main>

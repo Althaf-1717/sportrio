@@ -403,7 +403,7 @@ export function Settings() {
           className="button"
           onClick={() =>
             download(
-              "sportivo-data.json",
+              "sportrio-data.json",
               JSON.stringify(data, null, 2),
               "application/json",
             )
